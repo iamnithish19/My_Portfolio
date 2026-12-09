@@ -4,6 +4,8 @@ Personal portfolio website for **Nithish Sankara Narayanan S** (B.E. Computer Sc
 
 Repository: [iamnithish19/My_Portfolio](https://github.com/iamnithish19/My_Portfolio)
 
+Live Portfolio: https://iamnithish19.github.io/My_Portfolio/
+
 ## Running Locally
 
 ### Option 1: Using Node.js (zero dependencies)
